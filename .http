@@ -1,0 +1,30 @@
+### Recuperar todos los productos
+GET http://localhost:4000/api/products
+
+### Recuperar producto por id
+GET http://localhost:4000/api/products/6
+
+### Crear un producto
+POST  http://localhost:4000/api/products
+Content-Type: application/json
+
+{
+  "name": "Iphone 24 pulgadas",
+  "price": 1000
+}
+
+### Actualizar un producto
+PUT http://localhost:4000/api/products/3
+Content-Type: application/json
+
+{
+  "name": "Iphone 16",
+  "price": 0,
+  "availability": true
+}
+
+### Actualizar la disponibilidad de un producto
+PATCH http://localhost:4000/api/products/3
+
+### Eliminar un producto
+DELETE http://localhost:4000/api/products/7
